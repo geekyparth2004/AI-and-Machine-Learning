@@ -1,0 +1,24 @@
+{
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggest.preview": false,
+    "editor.tabCompletion": "off",
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.acceptSuggestionOnEnter": "on",
+    "python.analysis.autoImportCompletions": false,
+    "python.defaultInterpreterPath": "C:\\Users\\Parth Goel\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "notebook.editorOptionsCustomizations": {
+        "editor.quickSuggestions": {
+            "other": "on",
+            "comments": "off",
+            "strings": "on"
+        },
+        "editor.suggestOnTriggerCharacters": true
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

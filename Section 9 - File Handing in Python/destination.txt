@@ -1,0 +1,4 @@
+Hello World 
+This is the new lineThis is the append functionThis is the append functionHello 
+How are you 
+Welcome
